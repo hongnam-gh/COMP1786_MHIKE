@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:id="@+id/rootLayout"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp">
+
+    <TextView
+        android:id="@+id/tvWelcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome to M-Hike App"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="50dp"/>
+
+    <Button
+        android:id="@+id/btnAddHike"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ADD HIKING TRIP"
+        android:layout_marginBottom="20dp"
+        android:textColor="@android:color/white"/>
+
+    <Button
+        android:id="@+id/btnViewHikes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="VIEW HIKE TRIP LIST"
+        android:layout_marginBottom="20dp"
+        android:textColor="@android:color/white"/>
+
+    <Button
+        android:id="@+id/btnViewObservations"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="VIEW OBSERVATION"
+        android:layout_marginBottom="20dp"
+        android:textColor="@android:color/white"/>
+</LinearLayout>
